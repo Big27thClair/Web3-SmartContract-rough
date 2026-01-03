@@ -1,2 +1,3 @@
 /.venv_ape
 /node_modules
+tests/__pycache__/test_token.cpython-310-pytest-9.0.2.pyc
